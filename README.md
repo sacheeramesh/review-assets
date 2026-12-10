@@ -1,14 +1,14 @@
 # review-assets
 
-Animated GIFs used at the top of PR review comments.
+Animated GIFs used at the top of PR review comments. Every PR uses the same three GIFs;
+the PR's details (size, commit, finding counts) go in the comment text.
 
 | File | Used for |
 |:--|:--|
-| `reviews/<owner>/<repo>/pr-<n>-<sha7>-in-progress.gif` | "Review in progress" comment for one PR (Shadow step: the PR's name, size and file names) |
-| `reviews/<owner>/<repo>/pr-<n>-<sha7>.gif` | "Review complete" comment for one review (Diff run, showing that review's real comment counts) |
-| `reviews/private/<id>.gif` | "Review complete" for a private repo: labelled "Pull request", nothing names the repo |
-| `review-in-progress-generic.gif` | "Review in progress" for private repos (no PR details) |
-| `review-in-progress.gif`, `review-complete.gif` | Earlier fixed GIFs, kept because older comments link to them |
-| `review-ninja.gif`, `review-ninja-done.gif` | Earlier design, kept because older comments link to it |
+| `review-in-progress-generic.gif` | "Review in progress" comment (Shadow step: the ninja teleports between files and slices each bug) |
+| `review-complete-findings.gif` | "Review complete" comment when there are findings (Diff run: each bug becomes an inline comment) |
+| `review-complete-clean.gif` | "Review complete" comment when nothing was found ("No issues found") |
+| `reviews/…` | Earlier per-PR GIFs, kept because their comments link to them |
+| `review-in-progress.gif`, `review-complete.gif`, `review-ninja.gif`, `review-ninja-done.gif` | Earlier designs, kept because older comments link to them |
 
 Original pixel art.
